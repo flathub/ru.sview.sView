@@ -68,8 +68,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/gkv311/sview.git
-        tag: '26_09'
-        commit: 69b2009c0f13b6e246b79c966eacc757f9503398
+        tag: '27_01'
+        commit: 8101c909be42a0f268f3bc75c4d17142d5eabcb1
       - type: file
         path: ru.sview.sView.appdata.xml
     post-install:
